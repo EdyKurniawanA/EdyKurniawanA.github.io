@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edy Kurniawan A. — Computer Vision, YOLO &amp; Monitoring Systems</title>
+  <meta name="description" content="Electrical Engineering graduate building custom YOLO computer vision models, drone road-hazard detection, IoT telemetry, and real-time web monitoring dashboards." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Edy Kurniawan A.</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#projects" data-i18n="nav_work">Projects</a>
+        <a href="#services" data-i18n="nav_services">Services</a>
+        <a href="#stack" data-i18n="nav_stack">Stack</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="id">ID</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-eyebrow" data-i18n="hero_eyebrow">Electrical Engineering • Computer Vision • Web Monitoring</div>
+        <h1 data-i18n="hero_title">I build practical YOLO vision models &amp; real-time monitoring systems.</h1>
+        <p class="hero-lead" data-i18n="hero_lead">
+          Electrical Engineering graduate focused on custom object detection (YOLO + Roboflow), drone/CCTV video analytics, IoT telemetry, and clean web monitoring dashboards.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary" data-i18n="cta_work">Inspect Live Work</a>
+          <a href="#contact" class="btn btn-secondary" data-i18n="cta_hire">Request a Project</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="stat-value" data-i18n="stat_1_val">25–30 FPS</div>
+            <div class="stat-label" data-i18n="stat_1_lbl">Real-time YOLO drone inference</div>
+          </div>
+          <div>
+            <div class="stat-value" data-i18n="stat_2_val">1–5 Days</div>
+            <div class="stat-label" data-i18n="stat_2_lbl">Typical prototype &amp; web delivery</div>
+          </div>
+          <div>
+            <div class="stat-value" data-i18n="stat_3_val">End-to-End</div>
+            <div class="stat-label" data-i18n="stat_3_lbl">Dataset, training, GUI &amp; web dashboard</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker" data-i18n="work_kicker">Featured Engineering Work</div>
+            <h2 data-i18n="work_title">Drone Road-Damage Detection &amp; Telemetry System</h2>
+          </div>
+          <p class="section-sub" data-i18n="work_sub">
+            Click any capture below to inspect real inference output, FPS telemetry, class counts, and GPS integration.
+          </p>
+        </div>
+
+        <div class="showcase-grid">
+          <div class="viewer-card">
+            <div class="viewer-topbar mono">
+              <span>LIVE INFERENCE CAPTURE</span>
+              <span id="viewer-metrics" class="viewer-badge">29.4 FPS • Pothole (0.85)</span>
+            </div>
+            <div id="viewer-stage" class="viewer-stage" title="Click to zoom">
+              <img id="viewer-main-img" src="assets/pothole-detection.png" alt="Real-time YOLO road damage detection interface" />
+            </div>
+            <div class="viewer-caption">
+              <p id="viewer-caption-text">Real-time pothole detection from drone street feed with live CPU/RAM metrics &amp; GPS panel.</p>
+              <span class="mono" style="font-size: 0.75rem; color: var(--accent); white-space: nowrap;">Click to zoom</span>
+            </div>
+            <div class="viewer-thumbs">
+              <button type="button" class="thumb-btn active" aria-label="View Pothole Detection capture">
+                <img src="assets/pothole-detection.png" alt="Pothole detection thumbnail" />
+                <span class="thumb-label">Pothole 0.85</span>
+              </button>
+              <button type="button" class="thumb-btn" aria-label="View Transverse Crack capture">
+                <img src="assets/transverse-crack.png" alt="Transverse crack detection thumbnail" />
+                <span class="thumb-label">Cracks (2x)</span>
+              </button>
+              <button type="button" class="thumb-btn" aria-label="View Aerial Inspection capture">
+                <img src="assets/aerial-inspection.png" alt="Aerial road inspection thumbnail" />
+                <span class="thumb-label">Aerial 0.70</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="project-details">
+            <div>
+              <h3 data-i18n="proj_title">Real-Time Road Hazard Detection (YOLO + DJI Drone)</h3>
+              <p style="margin-top: 10px;" data-i18n="proj_desc">
+                Built an end-to-end computer vision monitoring application that detects road hazards (potholes and transverse cracks) from live drone footage with hardware performance metrics and GPS mapping hooks.
+              </p>
+            </div>
+
+            <ul class="feature-list">
+              <li data-i18n="feat_1">Custom dataset curation &amp; training pipeline using Roboflow, Google Colab, and Ultralytics YOLO.</li>
+              <li data-i18n="feat_2">Real-time desktop monitoring UI showing FPS, CPU/RAM/GPU usage, and live per-class detection counts.</li>
+              <li data-i18n="feat_3">Integrated GPS telemetry panel (latitude, longitude, altitude, satellites, HDOP) with direct Google Maps link.</li>
+              <li data-i18n="feat_4">Tested on real Indonesian road conditions with DJI drone video streams at 25–30 FPS.</li>
+            </ul>
+
+            <div class="repo-list">
+              <a class="repo-link" href="https://github.com/EdyKurniawanA/road_damage_computer_vision" target="_blank" rel="noopener noreferrer">
+                <span class="repo-name">road_damage_computer_vision</span>
+                <span class="repo-arrow">GitHub ↗</span>
+              </a>
+              <a class="repo-link" href="https://github.com/EdyKurniawanA/drone-yolo" target="_blank" rel="noopener noreferrer">
+                <span class="repo-name">drone-yolo</span>
+                <span class="repo-arrow">GitHub ↗</span>
+              </a>
+              <a class="repo-link" href="https://github.com/EdyKurniawanA/dji-yolo-detection" target="_blank" rel="noopener noreferrer">
+                <span class="repo-name">dji-yolo-detection</span>
+                <span class="repo-arrow">GitHub ↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top: 40px; padding-top: 32px; border-top: 1px solid var(--border);">
+          <div class="section-kicker" style="margin-bottom: 14px;">More Public Repositories</div>
+          <div class="services-grid">
+            <a class="service-card" href="https://github.com/EdyKurniawanA/babi-hutan-yolov5-detection" target="_blank" rel="noopener noreferrer">
+              <span class="service-index">YOLOv5 • COMPUTER VISION</span>
+              <h3>babi-hutan-yolov5-detection</h3>
+              <p>Custom YOLOv5 object detection model built for wild boar detection in agricultural/field environments.</p>
+              <div class="service-meta"><span>Python / YOLOv5</span><span>GitHub ↗</span></div>
+            </a>
+            <a class="service-card" href="https://github.com/EdyKurniawanA/charity_box" target="_blank" rel="noopener noreferrer">
+              <span class="service-index">IOT • EMBEDDED HARDWARE</span>
+              <h3>charity_box</h3>
+              <p>Smart IoT security box combining Arduino Mega, ESP32-CAM, DY50 fingerprint sensor, and GPS tracking.</p>
+              <div class="service-meta"><span>ESP32-CAM / GPS</span><span>GitHub ↗</span></div>
+            </a>
+            <a class="service-card" href="https://github.com/EdyKurniawanA/spreadsheet-to-mysql" target="_blank" rel="noopener noreferrer">
+              <span class="service-index">DATA PIPELINE • WEB</span>
+              <h3>spreadsheet-to-mysql &amp; crane-webapp</h3>
+              <p>Automated spreadsheet-to-MySQL data ingestion and web-based operational interfaces.</p>
+              <div class="service-meta"><span>MySQL / Web</span><span>GitHub ↗</span></div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker" data-i18n="services_kicker">Available for Freelance &amp; Prototypes</div>
+            <h2 data-i18n="services_title">Fast, Focused Technical Services</h2>
+          </div>
+          <p class="section-sub" data-i18n="services_sub">
+            Clear scope, text-friendly communication, and working deliverables ready to run on your machine or cloud.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="service-index">01 / COMPUTER VISION</span>
+            <h3 data-i18n="srv_1_title">Custom YOLO &amp; Computer Vision</h3>
+            <p data-i18n="srv_1_desc">
+              Dataset cleaning &amp; labeling in Roboflow, custom YOLOv8/v11 training, accuracy evaluation, and a ready-to-run Python inference script or desktop GUI.
+            </p>
+            <div class="service-meta">
+              <span data-i18n="srv_1_time">Delivery: 2–5 days</span>
+              <span data-i18n="srv_1_scope">Thesis / Startup / CCTV</span>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <span class="service-index">02 / WEB &amp; DASHBOARDS</span>
+            <h3 data-i18n="srv_2_title">Monitoring Dashboards &amp; Web Pages</h3>
+            <p data-i18n="srv_2_desc">
+              Clean, responsive portfolio/business websites or live sensor/data monitoring web dashboards connected to Firebase, Supabase, or REST/MQTT feeds.
+            </p>
+            <div class="service-meta">
+              <span data-i18n="srv_2_time">Delivery: 1–4 days</span>
+              <span data-i18n="srv_2_scope">Web / IoT / Analytics</span>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <span class="service-index">03 / IOT &amp; EMBEDDED</span>
+            <h3 data-i18n="srv_3_title">IoT &amp; Hardware Telemetry Prototypes</h3>
+            <p data-i18n="srv_3_desc">
+              Electrical engineering prototypes bridging microcontrollers (ESP32/Arduino), sensors, GPS modules, and real-time logging dashboards.
+            </p>
+            <div class="service-meta">
+              <span data-i18n="srv_3_time">Delivery: 3–7 days</span>
+              <span data-i18n="srv_3_scope">ESP32 / Sensors / Python</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker" data-i18n="stack_kicker">Technical Toolkit</div>
+            <h2 data-i18n="stack_title">Tools &amp; Technologies</h2>
+          </div>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-group">
+            <h3>Computer Vision &amp; AI</h3>
+            <div class="tag-list">
+              <span class="tag">Ultralytics YOLO</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">Roboflow</span>
+              <span class="tag">PyTorch</span>
+              <span class="tag">Google Colab</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <h3>Languages &amp; Web</h3>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">HTML / CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">GitHub Pages</span>
+              <span class="tag">REST APIs</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <h3>IoT &amp; Hardware</h3>
+            <div class="tag-list">
+              <span class="tag">Electrical Eng.</span>
+              <span class="tag">DJI Drone Feeds</span>
+              <span class="tag">GPS Telemetry</span>
+              <span class="tag">ESP32 / Arduino</span>
+              <span class="tag">Robotics</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <h3>Workflow</h3>
+            <div class="tag-list">
+              <span class="tag">Git &amp; GitHub</span>
+              <span class="tag">CUDA / GPU</span>
+              <span class="tag">Desktop GUIs</span>
+              <span class="tag">Video Demos</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section" style="border-bottom: none;">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <div class="section-kicker" data-i18n="contact_kicker">Work With Me</div>
+            <h2 data-i18n="contact_title">Need a YOLO model, monitoring dashboard, or prototype built fast?</h2>
+            <p data-i18n="contact_desc">
+              Send your project details via GitHub, LinkedIn, or message—no long meetings required. Clear scope, upfront milestones, and clean code.
+            </p>
+          </div>
+          <div class="contact-links">
+            <a class="btn btn-primary" href="https://github.com/EdyKurniawanA" target="_blank" rel="noopener noreferrer" data-i18n="contact_github">
+              GitHub Profile (@EdyKurniawanA)
+            </a>
+            <!-- Replace # with your actual LinkedIn profile URL -->
+            <a class="btn btn-secondary" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" data-i18n="contact_linkedin">
+              LinkedIn Profile (Add Your URL)
+            </a>
+            <!-- Replace mailto: with your actual email or wa.me link -->
+            <a class="btn btn-secondary" href="mailto:your.email@example.com" data-i18n="contact_email">
+              Email / WhatsApp (Add Your Contact)
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Edy Kurniawan A.</span>
+      <span class="mono">Built for GitHub Pages • EN / ID</span>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="Enlarged YOLO detection screenshot" />
+      <div class="lightbox-bar">
+        <span id="lightbox-caption" class="mono"></span>
+        <button id="lightbox-close" type="button" class="lightbox-close">Close (Esc)</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
