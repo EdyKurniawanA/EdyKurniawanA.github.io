@@ -66,8 +66,8 @@ const COPY = {
     contact_title: "Need a YOLO model, monitoring dashboard, or prototype built fast?",
     contact_desc: "Send your project details via GitHub, LinkedIn, or message—no long meetings required. Clear scope, upfront milestones, and clean code.",
     contact_github: "GitHub Profile (@EdyKurniawanA)",
-    contact_linkedin: "LinkedIn Profile (Add Your URL)",
-    contact_email: "Email / WhatsApp (Add Your Contact)"
+    contact_linkedin: "LinkedIn Profile",
+    contact_whatsapp: "WhatsApp Business (+62 851-1120-8074)"
   },
   id: {
     nav_work: "Proyek",
@@ -115,8 +115,8 @@ const COPY = {
     contact_title: "Butuh model YOLO, dashboard monitoring, atau website selesai cepat?",
     contact_desc: "Kirim detail kebutuhan Anda via teks (tanpa perlu meeting panjang). Ruang lingkup jelas, progres transparan, dan kode rapi siap pakai.",
     contact_github: "Profil GitHub (@EdyKurniawanA)",
-    contact_linkedin: "Profil LinkedIn (Isi Link Anda)",
-    contact_email: "Email / WhatsApp (Isi Kontak Anda)"
+    contact_linkedin: "Profil LinkedIn",
+    contact_whatsapp: "WhatsApp Business (+62 851-1120-8074)"
   }
 };
 
