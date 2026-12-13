@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Edy Kurniawan Aksan — Computer Vision (YOLO), Python Data Automation &amp; Next.js Dashboards</title>
-  <meta name="description" content="Electrical Engineering graduate building production-ready YOLO/ONNX computer vision apps, Python ETL &amp; web scraping pipelines, and real-time Next.js monitoring dashboards." />
+  <title>Edy Kurniawan Aksan — AI Vision (YOLO), Python Automation &amp; Web Dashboards</title>
+  <meta name="description" content="Electrical Engineering graduate building custom YOLO computer vision apps, Python data automations, and real-time web monitoring dashboards." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f6b56'/%3E%3Ctext x='16' y='22' text-anchor='middle' fill='%23faf9f6' font-family='monospace' font-size='18' font-weight='700'%3EE%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261212-3" />
 </head>
 <body>
   <header class="site-header">
@@ -19,8 +19,8 @@
         <span>Edy Kurniawan Aksan</span>
       </a>
       <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#projects" data-i18n="nav_work">Case Studies</a>
-        <a href="#services" data-i18n="nav_services">Packages &amp; Pricing</a>
+        <a href="#projects" data-i18n="nav_work">Projects</a>
+        <a href="#services" data-i18n="nav_services">Pricing</a>
         <a href="#stack" data-i18n="nav_stack">Stack</a>
         <a href="#contact" data-i18n="nav_contact">Contact</a>
       </nav>
@@ -38,29 +38,29 @@
       <div class="container">
         <div class="status-pill">
           <span class="status-dot" aria-hidden="true"></span>
-          <span data-i18n="hero_status">Available for Remote &amp; Freelance Projects — Fast 2–7 Day Delivery</span>
+          <span data-i18n="hero_status">Available for Remote &amp; Freelance Work • 2–7 Day Delivery</span>
         </div>
-        <div class="hero-eyebrow" data-i18n="hero_eyebrow">Computer Vision (YOLO) • Python Data Automation • Next.js Dashboards</div>
-        <h1 data-i18n="hero_title">I build production-ready YOLO vision apps, Python data pipelines, and real-time web dashboards.</h1>
+        <div class="hero-eyebrow" data-i18n="hero_eyebrow">AI Vision (YOLO) • Python Automation • Live Web Dashboards</div>
+        <h1 data-i18n="hero_title">I build custom AI vision apps, data automations, and live web dashboards.</h1>
         <p class="hero-lead" data-i18n="hero_lead">
-          Electrical Engineering graduate helping startups, operations teams, and researchers turn camera feeds, spreadsheets, and IoT sensors into automated, working software—delivered in days, not months.
+          Electrical engineer turning camera feeds, spreadsheets, and IoT sensors into reliable software—delivered in days.
         </p>
         <div class="hero-cta">
-          <a href="#projects" class="btn btn-primary" data-i18n="cta_work">Inspect Case Studies</a>
-          <a href="#services" class="btn btn-secondary" data-i18n="cta_hire">View Packages &amp; Pricing</a>
+          <a href="#projects" class="btn btn-primary" data-i18n="cta_work">See Real Projects</a>
+          <a href="#services" class="btn btn-secondary" data-i18n="cta_hire">View Starting Prices</a>
         </div>
         <div class="hero-stats">
           <div>
             <div class="stat-value" data-i18n="stat_1_val">25–30 FPS</div>
-            <div class="stat-label" data-i18n="stat_1_lbl">Real-time YOLO/ONNX drone inference</div>
+            <div class="stat-label" data-i18n="stat_1_lbl">Live drone YOLO detection speed</div>
           </div>
           <div>
-            <div class="stat-value" data-i18n="stat_2_val">4 Core Systems</div>
-            <div class="stat-label" data-i18n="stat_2_lbl">CV apps, MySQL ETL, Next.js &amp; IoT hardware</div>
+            <div class="stat-value" data-i18n="stat_2_val">5 Real Systems</div>
+            <div class="stat-label" data-i18n="stat_2_lbl">AI vision, data pipelines, web &amp; hardware</div>
           </div>
           <div>
             <div class="stat-value" data-i18n="stat_3_val">2–7 Days</div>
-            <div class="stat-label" data-i18n="stat_3_lbl">Fixed milestones, clean code &amp; video walkthrough</div>
+            <div class="stat-label" data-i18n="stat_3_lbl">Fast delivery with clean code &amp; video guide</div>
           </div>
         </div>
       </div>
@@ -68,93 +68,176 @@
 
     <section id="projects" class="section">
       <div class="container">
-        <div class="section-header">
-          <div>
-            <div class="section-kicker" data-i18n="work_kicker">Featured Case Study 01</div>
-            <h2 data-i18n="work_title">Drone Road-Damage Detection &amp; Telemetry System</h2>
-          </div>
-          <p class="section-sub" data-i18n="work_sub">
-            Click any capture below to inspect real inference output, FPS telemetry, class counts, and GPS integration.
-          </p>
-        </div>
-
-        <div class="showcase-grid">
-          <div class="viewer-card">
-            <div class="viewer-topbar mono">
-              <span id="viewer-mode-label">LIVE VIDEO DEMO</span>
-              <span id="viewer-metrics" class="viewer-badge">26–29 FPS • Pothole (0.78–0.86) + GPS</span>
-            </div>
-            <div id="viewer-stage" class="viewer-stage is-video">
-              <video id="viewer-main-video" src="assets/drone-yolo-demo.mp4" poster="assets/pothole-detection.png" autoplay muted loop playsinline controls aria-label="Live real-time Drone YOLO road hazard detection demo video"></video>
-              <img id="viewer-main-img" class="is-hidden" src="assets/pothole-detection.png" alt="Real-time YOLO road damage detection interface" />
-            </div>
-            <div class="viewer-caption">
-              <p id="viewer-caption-text">Unedited live DJI drone road-hazard tracking (pothole 0.78–0.86) with real-time FPS, CPU/RAM metrics &amp; active GPS lock.</p>
-              <span id="viewer-hint" class="mono" style="font-size: 0.75rem; color: var(--accent); white-space: nowrap;" data-i18n="video_hint">Live loop • Controls enabled</span>
-            </div>
-            <div class="viewer-thumbs">
-              <button type="button" class="thumb-btn active" aria-label="Watch Live YOLO Video Demo">
-                <div class="thumb-media">
-                  <img src="assets/pothole-detection.png" alt="Live video demo thumbnail" />
-                  <span class="thumb-play" aria-hidden="true">▶</span>
-                </div>
-                <span class="thumb-label">▶ Live Video</span>
-              </button>
-              <button type="button" class="thumb-btn" aria-label="View Pothole Detection capture">
-                <img src="assets/pothole-detection.png" alt="Pothole detection thumbnail" />
-                <span class="thumb-label">Pothole 0.85</span>
-              </button>
-              <button type="button" class="thumb-btn" aria-label="View Transverse Crack capture">
-                <img src="assets/transverse-crack.png" alt="Transverse crack detection thumbnail" />
-                <span class="thumb-label">Cracks (2x)</span>
-              </button>
-              <button type="button" class="thumb-btn" aria-label="View Aerial Inspection capture">
-                <img src="assets/aerial-inspection.png" alt="Aerial road inspection thumbnail" />
-                <span class="thumb-label">Aerial 0.70</span>
-              </button>
-            </div>
-          </div>
-
-          <div class="project-details">
+        <!-- FEATURED 01: DRONE ROAD-DAMAGE YOLO -->
+        <div class="showcase-block">
+          <div class="section-header">
             <div>
-              <h3 data-i18n="proj_title">Real-Time Road Hazard Detection (YOLO + ONNX + DJI Drone)</h3>
-              <p style="margin-top: 10px;" data-i18n="proj_desc">
-                End-to-end computer vision system detecting potholes and transverse cracks from live DJI RTMP streams across both a PySide6/Qt desktop monitor and a Next.js 15 TypeScript web interface.
-              </p>
+              <div class="section-kicker" data-i18n="work_kicker">Featured Project 01</div>
+              <h2 data-i18n="work_title">Drone Road-Damage Detection</h2>
+            </div>
+            <p class="section-sub" data-i18n="work_sub">
+              Watch the live demo or click any thumbnail below to switch the main display.
+            </p>
+          </div>
+
+          <div class="showcase-grid" id="drone-viewer">
+            <div class="viewer-card">
+              <div class="viewer-topbar mono">
+                <span id="viewer-mode-label">LIVE VIDEO DEMO</span>
+                <span id="viewer-metrics" class="viewer-badge">26–29 FPS • Pothole (0.78–0.86) + GPS</span>
+              </div>
+              <div id="viewer-stage" class="viewer-stage is-video">
+                <video id="viewer-main-video" src="assets/drone-yolo-demo.mp4" poster="assets/pothole-detection.png" autoplay muted loop playsinline controls aria-label="Live Drone YOLO road hazard detection video"></video>
+                <img id="viewer-main-img" class="is-hidden" hidden style="display: none;" src="assets/pothole-detection.png" alt="Real-time YOLO road damage detection capture" />
+              </div>
+              <div class="viewer-caption">
+                <p id="viewer-caption-text">Live DJI drone video tracking potholes in real time with FPS and GPS lock.</p>
+                <span id="viewer-hint" class="mono" style="font-size: 0.76rem; color: var(--accent); white-space: nowrap;" data-i18n="video_hint">Live loop • Controls on</span>
+              </div>
+              <div class="viewer-thumbs">
+                <button type="button" class="thumb-btn active" data-index="0" aria-label="Watch Live YOLO Video Demo">
+                  <div class="thumb-media">
+                    <img src="assets/pothole-detection.png" alt="Live video thumbnail" />
+                    <span class="thumb-play" aria-hidden="true">▶</span>
+                  </div>
+                  <span class="thumb-label">▶ Live Video</span>
+                </button>
+                <button type="button" class="thumb-btn" data-index="1" aria-label="View Pothole Detection capture">
+                  <img src="assets/pothole-detection.png" alt="Pothole detection thumbnail" />
+                  <span class="thumb-label">Pothole 0.85</span>
+                </button>
+                <button type="button" class="thumb-btn" data-index="2" aria-label="View Transverse Crack capture">
+                  <img src="assets/transverse-crack.png" alt="Transverse crack thumbnail" />
+                  <span class="thumb-label">Cracks (2x)</span>
+                </button>
+                <button type="button" class="thumb-btn" data-index="3" aria-label="View Aerial Inspection capture">
+                  <img src="assets/aerial-inspection.png" alt="Aerial road inspection thumbnail" />
+                  <span class="thumb-label">Aerial 0.70</span>
+                </button>
+              </div>
             </div>
 
-            <ul class="feature-list">
-              <li data-i18n="feat_1">Custom dataset curation &amp; training pipeline (Roboflow + Ultralytics YOLO) with ONNX Runtime export for fast local inference.</li>
-              <li data-i18n="feat_2">PySide6/Qt desktop UI displaying live FPS, CPU/RAM/GPU metrics, per-class counters, and automated CSV detection logging.</li>
-              <li data-i18n="feat_3">Serial NMEA GPS telemetry sync (latitude, longitude, altitude, satellites, HDOP) with direct coordinate export &amp; Google Maps links.</li>
-              <li data-i18n="feat_4">Tested on real Indonesian road footage at 25–30 FPS, paired with a Next.js 15 + React 19 monitoring frontend.</li>
-            </ul>
+            <div class="project-details">
+              <div>
+                <h3 data-i18n="proj_title">Spot potholes &amp; road cracks from live drone video.</h3>
+                <p data-i18n="proj_desc">
+                  Instead of inspecting roads manually, this app watches a live DJI drone stream and logs every hazard with its exact GPS location.
+                </p>
+              </div>
 
-            <div class="repo-list">
-              <a class="repo-link" href="https://drive.google.com/drive/folders/1QxLaQNnus46diHHplJTRjGXw7M42Tf07" target="_blank" rel="noopener noreferrer">
-                <span class="repo-name" data-i18n="drive_demo_link">Full Unedited Flight Recordings (Google Drive)</span>
-                <span class="repo-arrow">Watch ↗</span>
-              </a>
-              <a class="repo-link" href="https://github.com/EdyKurniawanA/road_damage_computer_vision" target="_blank" rel="noopener noreferrer">
-                <span class="repo-name">road_damage_computer_vision (PySide6 / ONNX)</span>
-                <span class="repo-arrow">GitHub ↗</span>
-              </a>
-              <a class="repo-link" href="https://github.com/EdyKurniawanA/drone-yolo" target="_blank" rel="noopener noreferrer">
-                <span class="repo-name">drone-yolo (YOLO + GPS Sync)</span>
-                <span class="repo-arrow">GitHub ↗</span>
-              </a>
-              <a class="repo-link" href="https://github.com/EdyKurniawanA/dji-yolo-detection" target="_blank" rel="noopener noreferrer">
-                <span class="repo-name">dji-yolo-detection (Next.js 15 UI)</span>
-                <span class="repo-arrow">GitHub ↗</span>
-              </a>
+              <ul class="feature-list">
+                <li data-i18n="feat_1">Custom YOLO + ONNX model running locally at 25–30 FPS.</li>
+                <li data-i18n="feat_2">Desktop monitor (PySide6) + web UI (Next.js) with live counters and CSV logs.</li>
+                <li data-i18n="feat_3">Live GPS coordinates with direct Google Maps links for every inspection.</li>
+              </ul>
+
+              <div class="repo-list">
+                <a class="repo-link" href="https://drive.google.com/drive/folders/1QxLaQNnus46diHHplJTRjGXw7M42Tf07" target="_blank" rel="noopener noreferrer">
+                  <span class="repo-name" data-i18n="drive_demo_link">Full Flight Recordings (Google Drive)</span>
+                  <span class="repo-arrow">Watch ↗</span>
+                </a>
+                <a class="repo-link" href="https://github.com/EdyKurniawanA/road_damage_computer_vision" target="_blank" rel="noopener noreferrer">
+                  <span class="repo-name">road_damage_computer_vision</span>
+                  <span class="repo-arrow">GitHub ↗</span>
+                </a>
+                <a class="repo-link" href="https://github.com/EdyKurniawanA/dji-yolo-detection" target="_blank" rel="noopener noreferrer">
+                  <span class="repo-name">dji-yolo-detection (Next.js UI)</span>
+                  <span class="repo-arrow">GitHub ↗</span>
+                </a>
+              </div>
             </div>
           </div>
         </div>
 
+        <!-- FEATURED 02: WILD BOAR FIELD DETECTION & DETERRENT SYSTEM -->
+        <div class="showcase-block">
+          <div class="section-header">
+            <div>
+              <div class="section-kicker" data-i18n="boar_kicker">Featured Project 02</div>
+              <h2 data-i18n="boar_title">Wild Boar AI Detection &amp; Field Deterrent</h2>
+            </div>
+            <p class="section-sub" data-i18n="boar_sub">
+              Browse all 7 photos—from the 5,854-image dataset and hardware tower to real cornfield Telegram alerts.
+            </p>
+          </div>
+
+          <div class="showcase-grid" id="boar-viewer">
+            <div class="viewer-card">
+              <div class="viewer-topbar mono">
+                <span id="boar-step-label">FIELD PROOF • 1 / 7</span>
+                <span id="boar-metrics" class="viewer-badge">Telegram Alert • Cornfield (0.60–0.62)</span>
+              </div>
+              <div id="boar-stage" class="viewer-stage" title="Click to zoom">
+                <img id="boar-main-img" src="assets/boar-telegram-alerts.jpg" alt="Real-time wild boar detection Telegram bot alert in cornfield" />
+              </div>
+              <div class="viewer-caption">
+                <p id="boar-caption-text">Real Telegram bot alerts sent from a cornfield whenever a wild boar enters the frame.</p>
+                <div class="viewer-controls">
+                  <button type="button" id="boar-prev" class="gallery-nav-btn" aria-label="Previous photo">‹ Prev</button>
+                  <button type="button" id="boar-next" class="gallery-nav-btn" aria-label="Next photo">Next ›</button>
+                </div>
+              </div>
+              <div class="viewer-thumbs viewer-thumbs-7">
+                <button type="button" class="thumb-btn active" data-index="0" aria-label="View Telegram field alerts">
+                  <img src="assets/boar-telegram-alerts.jpg" alt="Telegram alerts thumbnail" />
+                  <span class="thumb-label">Telegram Alerts</span>
+                </button>
+                <button type="button" class="thumb-btn" data-index="1" aria-label="View deterrent hardware tower front">
+                  <img src="assets/boar-hardware-front.jpg" alt="Hardware tower front thumbnail" />
+                  <span class="thumb-label">Field Tower</span>
+                </button>
+                <button type="button" class="thumb-btn" data-index="2" aria-label="View weatherproof enclosure box">
+                  <img src="assets/boar-hardware-box.jpg" alt="Enclosure box thumbnail" />
+                  <span class="thumb-label">Steel Box</span>
+                </button>
+                <button type="button" class="thumb-btn" data-index="3" aria-label="View 12V battery and wiring">
+                  <img src="assets/boar-battery-wiring.jpg" alt="Battery wiring thumbnail" />
+                  <span class="thumb-label">12V Wiring</span>
+                </button>
+                <button type="button" class="thumb-btn" data-index="4" aria-label="View system architecture diagram">
+                  <img src="assets/boar-architecture.jpg" alt="System block diagram thumbnail" />
+                  <span class="thumb-label">Block Diagram</span>
+                </button>
+                <button type="button" class="thumb-btn" data-index="5" aria-label="View 5,854 image Roboflow dataset">
+                  <img src="assets/boar-roboflow-dataset.jpg" alt="Roboflow dataset thumbnail" />
+                  <span class="thumb-label">5,854 Dataset</span>
+                </button>
+                <button type="button" class="thumb-btn" data-index="6" aria-label="View YOLOv5 Colab GPU training">
+                  <img src="assets/boar-colab-training.jpg" alt="Colab training thumbnail" />
+                  <span class="thumb-label">YOLOv5 Train</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="project-details">
+              <div>
+                <h3 data-i18n="boar_proj_title">Protect farmland automatically—day and night.</h3>
+                <p data-i18n="boar_proj_desc">
+                  Built a complete field unit combining a custom YOLOv5 detector, night-vision infrared LEDs, a Bluetooth deterrent speaker, and instant Telegram alerts.
+                </p>
+              </div>
+
+              <ul class="feature-list">
+                <li data-i18n="boar_feat_1">Curated and labeled 5,854 wild boar images in Roboflow, trained for 50 epochs on Colab T4 GPU.</li>
+                <li data-i18n="boar_feat_2">12V 9Ah battery-powered steel tower with IR night illuminator and audio amplifier deterrent.</li>
+                <li data-i18n="boar_feat_3">Sends instant bounding-box photo alerts directly to farmers on Telegram.</li>
+              </ul>
+
+              <div class="repo-list">
+                <a class="repo-link" href="https://github.com/EdyKurniawanA/babi-hutan-yolov5-detection" target="_blank" rel="noopener noreferrer">
+                  <span class="repo-name">babi-hutan-yolov5-detection</span>
+                  <span class="repo-arrow">GitHub ↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MORE PROJECTS: 3 CLEAN CARDS -->
         <div class="case-studies-wrap">
-          <div class="section-kicker" data-i18n="more_kicker">Additional Engineering Case Studies</div>
+          <div class="section-kicker" data-i18n="more_kicker">More Real Projects</div>
           <div class="case-grid">
-            <!-- Case Study 02: Python Data Pipeline & Competitor Scraping -->
+            <!-- Card 03: Python ETL & Scraper -->
             <article class="case-card">
               <div class="case-visual" aria-label="Automated Python ETL and Scraping Architecture">
                 <svg viewBox="0 0 480 300" role="img" aria-label="Google Sheets and Competitor Scraping to MySQL ETL Architecture">
@@ -165,88 +248,73 @@
                     </pattern>
                   </defs>
                   <rect width="480" height="300" fill="url(#grid-etl)" />
-                  <!-- Top bar -->
                   <rect x="0" y="0" width="480" height="34" fill="#161614" />
                   <circle cx="18" cy="17" r="4" fill="#0f6b56" />
-                  <text x="30" y="21" fill="#faf9f6" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">PRODUCTION ETL PIPELINE • PYTHON + MYSQL</text>
-                  <!-- Sources -->
+                  <text x="30" y="21" fill="#faf9f6" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">DATA PIPELINE • PYTHON + MYSQL</text>
                   <rect x="20" y="64" width="122" height="62" rx="8" fill="#ffffff" stroke="#d4d0c5" stroke-width="1.5" />
                   <text x="32" y="88" fill="#0f6b56" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600">SOURCE 01</text>
                   <text x="32" y="106" fill="#161614" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700">Google Sheets</text>
                   <text x="32" y="119" fill="#5c5b55" font-family="Inter, sans-serif" font-size="9.5">Leads &amp; Closings</text>
-
                   <rect x="20" y="152" width="122" height="62" rx="8" fill="#ffffff" stroke="#d4d0c5" stroke-width="1.5" />
                   <text x="32" y="176" fill="#0f6b56" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600">SOURCE 02</text>
                   <text x="32" y="194" fill="#161614" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700">Web Scraper</text>
-                  <text x="32" y="207" fill="#5c5b55" font-family="Inter, sans-serif" font-size="9.5">Competitor Pricing</text>
-
-                  <!-- Arrows to center -->
+                  <text x="32" y="207" fill="#5c5b55" font-family="Inter, sans-serif" font-size="9.5">Competitor Prices</text>
                   <path d="M 142 95 L 176 132" stroke="#0f6b56" stroke-width="2" fill="none" />
                   <path d="M 142 183 L 176 146" stroke="#0f6b56" stroke-width="2" fill="none" />
-
-                  <!-- Python Engine -->
                   <rect x="176" y="88" width="134" height="106" rx="10" fill="#eaf4f1" stroke="#0f6b56" stroke-width="1.8" />
                   <text x="190" y="111" fill="#0f6b56" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700">PYTHON ENGINE</text>
                   <text x="190" y="131" fill="#161614" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700">Pandas + ETL</text>
                   <text x="190" y="150" fill="#5c5b55" font-family="JetBrains Mono, monospace" font-size="9">• Phone Dedupe</text>
                   <text x="190" y="165" fill="#5c5b55" font-family="JetBrains Mono, monospace" font-size="9">• Fuzzy Matching</text>
                   <text x="190" y="180" fill="#5c5b55" font-family="JetBrains Mono, monospace" font-size="9">• Scheduled Sync</text>
-
-                  <!-- Arrow to DB -->
                   <path d="M 310 141 L 332 141" stroke="#0f6b56" stroke-width="2" fill="none" />
                   <polygon points="332,136 341,141 332,146" fill="#0f6b56" />
-
-                  <!-- MySQL DB -->
                   <rect x="342" y="84" width="122" height="114" rx="10" fill="#161614" />
                   <text x="354" y="108" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600">MYSQL DB</text>
                   <text x="354" y="128" fill="#ffffff" font-family="Space Grotesk, sans-serif" font-size="11.5" font-weight="700">3 Synced Tables</text>
                   <text x="354" y="148" fill="#d4d0c5" font-family="JetBrains Mono, monospace" font-size="8.6">leads_tracking</text>
                   <text x="354" y="163" fill="#d4d0c5" font-family="JetBrains Mono, monospace" font-size="8.6">closing_students</text>
                   <text x="354" y="178" fill="#d4d0c5" font-family="JetBrains Mono, monospace" font-size="8.6">main_data</text>
-
-                  <!-- Bottom metric strip -->
                   <rect x="18" y="236" width="446" height="44" rx="6" fill="#ffffff" stroke="#e5e2d9" />
                   <text x="241" y="262" text-anchor="middle" fill="#161614" font-family="JetBrains Mono, monospace" font-size="9.6" font-weight="600">No manual CSV merges • Automated weekly pricing sync</text>
                 </svg>
               </div>
               <div class="case-body">
-                <span class="service-index">02 / DATA PIPELINE &amp; SCRAPING</span>
-                <h3 data-i18n="case2_title">Sheets-to-MySQL ETL &amp; Competitor Scraper</h3>
+                <span class="service-index">03 / DATA AUTOMATION</span>
+                <h3 data-i18n="case2_title">Sheets-to-MySQL &amp; Price Scraper</h3>
                 <p data-i18n="case2_desc">
-                  Built for an education business to automate lead-to-enrollment syncing from Google Sheets into MySQL with phone-number deduplication, 60%+ fuzzy name matching, and automated competitor price scraping.
+                  Syncs business leads from Google Sheets into MySQL automatically, cleans duplicates, and tracks competitor prices every week.
                 </p>
                 <div class="case-tags">
                   <span class="case-tag">Python</span>
                   <span class="case-tag">Pandas</span>
                   <span class="case-tag">MySQL</span>
-                  <span class="case-tag">gspread</span>
-                  <span class="case-tag">BeautifulSoup</span>
+                  <span class="case-tag">Web Scraping</span>
                 </div>
                 <div class="case-footer">
-                  <span style="color: var(--text-muted);" data-i18n="case2_note">Production Client System</span>
-                  <a id="case2-link" class="case-link" href="#contact" data-i18n="case2_cta">Request Walkthrough →</a>
+                  <span style="color: var(--text-muted);" data-i18n="case2_note">Client Production Tool</span>
+                  <a id="case2-link" class="case-link" href="#contact" data-i18n="case2_cta">Ask for Demo →</a>
                 </div>
               </div>
             </article>
 
-            <!-- Case Study 03: Operational Web Monitoring Dashboard (crane-webapp) -->
+            <!-- Card 04: Overhead Crane IoT Dashboard -->
             <article class="case-card">
-              <div class="case-visual zoomable" id="crane-visual" data-zoom-src="assets/crane-webapp.png" data-zoom-caption="Overhead Crane Real-Time IoT Dashboard (crane-webapp) — Next.js 14 + Firebase Realtime DB syncing Load Cell, Humidity, Temperature, Vibration &amp; 3D HC-SR04 spatial coordinates">
-                <img src="assets/crane-webapp.png" alt="Overhead Crane real-time IoT monitoring web dashboard built with Next.js and Firebase" />
+              <div class="case-visual zoomable" id="crane-visual" data-zoom-src="assets/crane-webapp.png" data-zoom-caption="Overhead Crane IoT Dashboard — Next.js + Firebase Realtime DB syncing weight, temperature, humidity, vibration &amp; 3D position">
+                <img src="assets/crane-webapp.png" alt="Overhead Crane real-time IoT web dashboard" />
                 <span class="visual-pill" data-i18n="crane_pill">REAL UI • CLICK TO ZOOM</span>
               </div>
               <div class="case-body">
-                <span class="service-index">03 / WEB MONITORING APP</span>
-                <h3 data-i18n="case3_title">Overhead Crane Real-Time IoT Dashboard</h3>
+                <span class="service-index">04 / WEB DASHBOARD</span>
+                <h3 data-i18n="case3_title">Overhead Crane IoT Dashboard</h3>
                 <p data-i18n="case3_desc">
-                  Next.js 14 + TypeScript + Firebase Realtime DB dashboard visualizing live Load Cell weight, Temperature, Humidity, Vibration charts, and a 3D HC-SR04 X/Y/Z spatial grid with Light/Dark themes and Firebase Auth.
+                  Real-time Next.js + Firebase dashboard tracking crane weight, temperature, humidity, vibration, and a live 3D position grid.
                 </p>
                 <div class="case-tags">
                   <span class="case-tag">Next.js 14</span>
                   <span class="case-tag">TypeScript</span>
-                  <span class="case-tag">Firebase RTDB</span>
-                  <span class="case-tag">3D Telemetry</span>
-                  <span class="case-tag">Tailwind CSS</span>
+                  <span class="case-tag">Firebase</span>
+                  <span class="case-tag">3D Plot</span>
                 </div>
                 <div class="case-footer">
                   <a class="case-link" href="https://drive.google.com/drive/folders/1rzKm4k0L8A__tDU5rAIHdulptDyov9iU" target="_blank" rel="noopener noreferrer" data-i18n="crane_demo_cta">Demo Videos ↗</a>
@@ -255,27 +323,27 @@
               </div>
             </article>
 
-            <!-- Case Study 04: Hardware IoT PCB & Wild Boar YOLOv5 -->
+            <!-- Card 05: Smart IoT Security Box (charity_box) -->
             <article class="case-card">
-              <div class="case-visual zoomable" id="pcb-visual" data-zoom-src="assets/charity-box-pcb.jpg" data-zoom-caption="Smart IoT Security Box (charity_box) — Custom PCB Schematic combining Arduino Mega 2560, ESP32-CAM, R307 Fingerprint, GPS NEO-6M &amp; SIM800L">
-                <img src="assets/charity-box-pcb.jpg" alt="Custom PCB schematic for Smart IoT Security Box (charity_box)" />
+              <div class="case-visual zoomable" id="pcb-visual" data-zoom-src="assets/charity-box-pcb.jpg" data-zoom-caption="Smart IoT Security Box (charity_box) — Custom PCB combining Arduino Mega, ESP32-CAM, Fingerprint Sensor, GPS &amp; SMS">
+                <img src="assets/charity-box-pcb.jpg" alt="Custom PCB schematic for Smart IoT Security Box" />
                 <span class="visual-pill" data-i18n="pcb_pill">REAL PCB • CLICK TO ZOOM</span>
               </div>
               <div class="case-body">
-                <span class="service-index">04 / IOT HARDWARE &amp; AGRI-CV</span>
-                <h3 data-i18n="case4_title">Smart IoT Security Box &amp; Wild Boar YOLOv5</h3>
+                <span class="service-index">05 / IOT HARDWARE</span>
+                <h3 data-i18n="case4_title">Smart IoT Security Box</h3>
                 <p data-i18n="case4_desc">
-                  Full-stack Electrical Engineering proof: custom PCB &amp; firmware combining Arduino Mega, ESP32-CAM live web/Telegram streaming, fingerprint auth, GPS &amp; SMS fallback—plus custom-labeled YOLOv5 wild boar detection for local webcams.
+                  Custom PCB and firmware with fingerprint lock, ESP32-CAM live video, GPS tracking, tamper alarm, and Telegram + SMS alerts.
                 </p>
                 <div class="case-tags">
+                  <span class="case-tag">PCB Design</span>
                   <span class="case-tag">ESP32-CAM</span>
                   <span class="case-tag">Arduino Mega</span>
-                  <span class="case-tag">GPS / Telegram</span>
-                  <span class="case-tag">YOLOv5</span>
+                  <span class="case-tag">GPS / SMS</span>
                 </div>
                 <div class="case-footer">
-                  <a class="case-link" href="https://github.com/EdyKurniawanA/charity_box" target="_blank" rel="noopener noreferrer">charity_box ↗</a>
-                  <a class="case-link" href="https://github.com/EdyKurniawanA/babi-hutan-yolov5-detection" target="_blank" rel="noopener noreferrer">babi-hutan-yolo ↗</a>
+                  <span style="color: var(--text-muted);">charity_box</span>
+                  <a class="case-link" href="https://github.com/EdyKurniawanA/charity_box" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
                 </div>
               </div>
             </article>
@@ -288,71 +356,71 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <div class="section-kicker" data-i18n="services_kicker">Productized Engineering Packages</div>
-            <h2 data-i18n="services_title">Clear Scope, Fast Turnaround, Transparent Starting Rates</h2>
+            <div class="section-kicker" data-i18n="services_kicker">Services &amp; Starting Prices</div>
+            <h2 data-i18n="services_title">Simple Packages, Fast Delivery</h2>
           </div>
           <p class="section-sub" data-i18n="services_sub">
-            Remote-first delivery with fixed milestones, clean GitHub code, and a recorded walkthrough video—no unnecessary meetings.
+            Clear upfront pricing, clean code on GitHub, and a short video showing you how to run everything.
           </p>
         </div>
 
         <div class="services-grid">
           <article class="service-card">
             <div class="service-top">
-              <span class="service-index">01 / COMPUTER VISION</span>
+              <span class="service-index">01 / AI VISION</span>
               <span class="service-price" data-i18n="srv_1_price">From $150</span>
             </div>
-            <h3 data-i18n="srv_1_title">Custom YOLO &amp; Computer Vision</h3>
+            <h3 data-i18n="srv_1_title">Custom YOLO Object Detection</h3>
             <p data-i18n="srv_1_desc">
-              End-to-end object detection models trained on your custom dataset and packaged into a ready-to-run desktop or webcam/CCTV inference app.
+              Turn your camera, drone, or CCTV feed into an automated detector trained on your own objects.
             </p>
             <ul class="service-deliverables">
-              <li data-i18n="srv_1_d1">Dataset cleaning, labeling &amp; augmentation (Roboflow)</li>
-              <li data-i18n="srv_1_d2">Custom YOLOv8/v11 training + ONNX export &amp; mAP report</li>
-              <li data-i18n="srv_1_d3">Python inference script or PySide6 desktop GUI + setup guide</li>
+              <li data-i18n="srv_1_d1">Clean &amp; label dataset in Roboflow</li>
+              <li data-i18n="srv_1_d2">Train YOLO/ONNX model + accuracy report</li>
+              <li data-i18n="srv_1_d3">Ready-to-run Python or desktop GUI app</li>
             </ul>
             <div class="service-meta">
-              <span data-i18n="srv_1_time">Delivery: 3–5 days</span>
+              <span data-i18n="srv_1_time">3–5 days</span>
               <a href="#contact" class="service-cta" data-i18n="srv_cta">Start project →</a>
             </div>
           </article>
 
           <article class="service-card">
             <div class="service-top">
-              <span class="service-index">02 / DATA &amp; AUTOMATION</span>
+              <span class="service-index">02 / AUTOMATION</span>
               <span class="service-price" data-i18n="srv_2_price">From $120</span>
             </div>
-            <h3 data-i18n="srv_2_title">Python Data Pipelines &amp; Web Scraping</h3>
+            <h3 data-i18n="srv_2_title">Python Data &amp; Web Scraping</h3>
             <p data-i18n="srv_2_desc">
-              Eliminate manual copy-pasting with automated Python scripts that sync spreadsheets, APIs, and competitor sites directly into your database.
+              Stop copying spreadsheets by hand—automate syncing, cleaning, and web price monitoring.
             </p>
             <ul class="service-deliverables">
-              <li data-i18n="srv_2_d1">Google Sheets / CSV / REST API → MySQL or PostgreSQL sync</li>
-              <li data-i18n="srv_2_d2">Data cleaning, deduplication &amp; fuzzy record matching</li>
-              <li data-i18n="srv_2_d3">Structured competitor/web scraper + scheduling instructions</li>
+              <li data-i18n="srv_2_d1">Google Sheets / API → MySQL or Postgres sync</li>
+              <li data-i18n="srv_2_d2">Duplicate removal &amp; smart name matching</li>
+              <li data-i18n="srv_2_d3">Automated web scraper + schedule setup</li>
             </ul>
             <div class="service-meta">
-              <span data-i18n="srv_2_time">Delivery: 2–4 days</span>
+              <span data-i18n="srv_2_time">2–4 days</span>
               <a href="#contact" class="service-cta" data-i18n="srv_cta">Start project →</a>
             </div>
           </article>
 
           <article class="service-card">
             <div class="service-top">
-              <span class="service-index">03 / WEB &amp; DASHBOARDS</span>
+              <span class="service-index">03 / DASHBOARDS</span>
               <span class="service-price" data-i18n="srv_3_price">From $200</span>
             </div>
-            <h3 data-i18n="srv_3_title">Web Monitoring Dashboards (Next.js)</h3>
+            <h3 data-i18n="srv_3_title">Live Web Monitoring Dashboards</h3>
             <p data-i18n="srv_3_desc">
-              Clean, responsive web dashboards to visualize live sensor telemetry, AI detection logs, or business KPIs in real time.
+              See your sensor readings, AI detections, or business data clearly from any browser.
             </p>
             <ul class="service-deliverables">
-              <li data-i18n="srv_3_d1">Next.js + TypeScript + Tailwind responsive frontend</li>
-              <li data-i18n="srv_3_d2">Connected to Firebase, Supabase, MySQL, or REST/MQTT APIs</li>
-              <li data-i18n="srv_3_d3">Deployed live with clean repository &amp; walkthrough video</li>
+              <li data-i18n="srv_3_d1">Fast Next.js + TypeScript + Tailwind UI</li>
+              <li data-i18n="srv_3_d2">Live Firebase, Supabase, or REST/MQTT feed</li>
+              <li data-i18n="srv_3_d3">Deployed live + source code &amp; video guide</li>
             </ul>
             <div class="service-meta">
-              <span data-i18n="srv_3_time">Delivery: 4–7 days</span>
+              <span data-i18n="srv_3_time">4–7 days</span>
               <a href="#contact" class="service-cta" data-i18n="srv_cta">Start project →</a>
             </div>
           </article>
@@ -361,18 +429,18 @@
         <div class="process-strip">
           <div class="process-step">
             <div class="process-num">STEP 01</div>
-            <h4 data-i18n="proc_1_title">Free 15-Min Scope Review</h4>
-            <p data-i18n="proc_1_desc">Send your dataset, spreadsheet, or dashboard goal via email, Upwork, or WhatsApp—I reply with a clear fixed quote.</p>
+            <h4 data-i18n="proc_1_title">Quick Scope Check</h4>
+            <p data-i18n="proc_1_desc">Send your goal or sample files. You get a clear fixed price and timeline—no long calls.</p>
           </div>
           <div class="process-step">
             <div class="process-num">STEP 02</div>
-            <h4 data-i18n="proc_2_title">Fast 24–72h Working Preview</h4>
-            <p data-i18n="proc_2_desc">You see an early working prototype or sample output quickly so we verify accuracy before final polish.</p>
+            <h4 data-i18n="proc_2_title">Early Working Preview</h4>
+            <p data-i18n="proc_2_desc">Within 24–72 hours you see a real working demo so we make sure everything fits.</p>
           </div>
           <div class="process-step">
             <div class="process-num">STEP 03</div>
-            <h4 data-i18n="proc_3_title">Clean Code + Video Handover</h4>
-            <p data-i18n="proc_3_desc">Delivered with documented source code, step-by-step setup README, and a short screen-recorded walkthrough video.</p>
+            <h4 data-i18n="proc_3_title">Clean Code + Video Guide</h4>
+            <p data-i18n="proc_3_desc">You receive documented code, setup steps, and a short screen-recorded walkthrough.</p>
           </div>
         </div>
       </div>
@@ -382,8 +450,8 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <div class="section-kicker" data-i18n="stack_kicker">Technical Toolkit</div>
-            <h2 data-i18n="stack_title">Production Tools &amp; Technologies</h2>
+            <div class="section-kicker" data-i18n="stack_kicker">Toolkit</div>
+            <h2 data-i18n="stack_title">Tools I Build With</h2>
           </div>
         </div>
 
@@ -428,8 +496,8 @@
               <span class="tag">ESP32-CAM</span>
               <span class="tag">Arduino Mega</span>
               <span class="tag">GPS NEO-6M</span>
-              <span class="tag">Telegram Bot API</span>
-              <span class="tag">PCB Schematics</span>
+              <span class="tag">Telegram Bot</span>
+              <span class="tag">PCB Design</span>
             </div>
           </div>
         </div>
@@ -440,33 +508,33 @@
       <div class="container">
         <div class="contact-box">
           <div>
-            <div class="section-kicker" data-i18n="contact_kicker">Start a Project</div>
-            <h2 data-i18n="contact_title">Need a YOLO model, Python data pipeline, or monitoring dashboard built fast?</h2>
+            <div class="section-kicker" data-i18n="contact_kicker">Let's Work Together</div>
+            <h2 data-i18n="contact_title">Have a project in mind? Let's build it fast.</h2>
             <p data-i18n="contact_desc">
-              Send your requirements via email, Upwork/Fiverr, LinkedIn, or WhatsApp—no long meetings required. Clear fixed milestones, clean code, and worldwide remote availability.
+              Message me your idea or sample files by email, Upwork, or WhatsApp. Fast text communication, fixed milestones, and worldwide remote availability.
             </p>
             <div class="contact-note" data-i18n="contact_payment">
-              International USD &amp; Indonesian IDR payments supported • Typical response &lt; 6 hours
+              Accepts USD &amp; IDR payments • Usually replies within 6 hours
             </div>
           </div>
           <div class="contact-links">
-            <a id="btn-email" class="btn btn-primary is-hidden" href="#" data-i18n="contact_email">
-              Email Me Directly
+            <a id="btn-email" class="btn btn-primary" href="mailto:edykurniawanelektronika@gmail.com?subject=Engineering%20Project%20Inquiry" data-i18n="contact_email">
+              Email Me (edykurniawanelektronika@gmail.com)
             </a>
-            <a id="btn-upwork" class="btn btn-secondary is-hidden" href="#" target="_blank" rel="noopener noreferrer" data-i18n="contact_upwork">
+            <a id="btn-upwork" class="btn btn-secondary" href="https://www.upwork.com/freelancers/~011f4b1a434345fafd" target="_blank" rel="noopener noreferrer" data-i18n="contact_upwork">
               Hire via Upwork
             </a>
             <a id="btn-fiverr" class="btn btn-secondary is-hidden" href="#" target="_blank" rel="noopener noreferrer" data-i18n="contact_fiverr">
               Order via Fiverr
             </a>
-            <a id="btn-whatsapp" class="btn btn-primary" href="https://wa.me/6285111208074?text=Hi%20Edy%2C%20I%27d%20like%20to%20discuss%20an%20engineering%20project" target="_blank" rel="noopener noreferrer" data-i18n="contact_whatsapp">
-              WhatsApp Business (+62 851-1120-8074)
+            <a id="btn-whatsapp" class="btn btn-secondary" href="https://wa.me/6285111208074?text=Hi%20Edy%2C%20I%27d%20like%20to%20discuss%20an%20engineering%20project" target="_blank" rel="noopener noreferrer" data-i18n="contact_whatsapp">
+              WhatsApp (+62 851-1120-8074)
             </a>
             <a class="btn btn-secondary" href="https://www.linkedin.com/in/edy-kurniawan-a-/" target="_blank" rel="noopener noreferrer" data-i18n="contact_linkedin">
               LinkedIn Profile
             </a>
             <a class="btn btn-secondary" href="https://github.com/EdyKurniawanA" target="_blank" rel="noopener noreferrer" data-i18n="contact_github">
-              GitHub Profile (@EdyKurniawanA)
+              GitHub (@EdyKurniawanA)
             </a>
           </div>
         </div>
@@ -491,6 +559,6 @@
     </div>
   </div>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=20261212-3"></script>
 </body>
 </html>
